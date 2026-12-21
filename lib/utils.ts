@@ -4,8 +4,7 @@ import { readFile } from 'fs';
 export type Frame = { before: number; after: number };
 export type Location = ts.server.protocol.Location;
 export type Diagnostic =
-  | ts.server.protocol.Diagnostic
-  | ts.server.protocol.DiagnosticWithLinePosition;
+  ts.server.protocol.Diagnostic | ts.server.protocol.DiagnosticWithLinePosition;
 
 /** Сообщение является ответом на запрос */
 export const isResponse = (msg: ts.server.protocol.Message): msg is ts.server.protocol.Response =>
