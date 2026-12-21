@@ -1,6 +1,6 @@
 {
   "name": "@selectel/ts-check",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "CLI utility for checking types using TypeScript server",
   "repository": "selectel/ts-check",
   "license": "MIT",
